@@ -1,0 +1,23 @@
+{
+  "build": {
+    "command": "npm run build",
+    "output_dir": "dist",
+    "env_vars": {
+      "NODE_VERSION": "18"
+    }
+  },
+  "routes": [
+    {
+      "source": "/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/view/:docId",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/editor",
+      "destination": "/index.html"
+    }
+  ]
+}
